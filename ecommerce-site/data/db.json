@@ -1,0 +1,347 @@
+{
+  "posts": [
+    {
+      "name": "Arun Kumar",
+      "jobRole": "Frontend Developer",
+      "address": "Chennai",
+      "mobile": "9876543101",
+      "salary": 45000
+    },
+    {
+      "name": "Priya Sharma",
+      "jobRole": "Backend Developer",
+      "address": "Bangalore",
+      "mobile": "9876543102",
+      "salary": 52000
+    },
+    {
+      "name": "Vikram Rao",
+      "jobRole": "UI/UX Designer",
+      "address": "Hyderabad",
+      "mobile": "9876543103",
+      "salary": 47000
+    },
+    {
+      "name": "Meena Devi",
+      "jobRole": "Project Manager",
+      "address": "Delhi",
+      "mobile": "9876543104",
+      "salary": 65000
+    },
+    {
+      "name": "Sanjay Patel",
+      "jobRole": "QA Engineer",
+      "address": "Ahmedabad",
+      "mobile": "9876543105",
+      "salary": 42000
+    },
+    {
+      "name": "Karthik R",
+      "jobRole": "MobileApp Developer",
+      "address": "Coimbatore",
+      "mobile": "9876543106",
+      "salary": 50000
+    },
+    {
+      "name": "Divya N",
+      "jobRole": "HR Executive",
+      "address": "Chennai",
+      "mobile": "9876543107",
+      "salary": 38000
+    },
+    {
+      "name": "Rahul Mehta",
+      "jobRole": "DevOps Engineer",
+      "address": "Pune",
+      "mobile": "9876543108",
+      "salary": 62000
+    },
+    {
+      "name": "Sneha Kapoor",
+      "jobRole": "Software Engineer",
+      "address": "Mumbai",
+      "mobile": "9876543109",
+      "salary": 54000
+    },
+    {
+      "name": "Ajay Singh",
+      "jobRole": "System Admin",
+      "address": "Delhi",
+      "mobile": "9876543110",
+      "salary": 48000
+    },
+    {
+      "name": "Anita Das",
+      "jobRole": "Data Analyst",
+      "address": "Kolkata",
+      "mobile": "9876543111",
+      "salary": 53000
+    },
+    {
+      "name": "Rohit Verma",
+      "jobRole": "Cloud Architect",
+      "address": "Bangalore",
+      "mobile": "9876543112",
+      "salary": 70000
+    },
+    {
+      "name": "Lakshmi Prasad",
+      "jobRole": "Product Designer",
+      "address": "Vizag",
+      "mobile": "9876543113",
+      "salary": 46000
+    },
+    {
+      "name": "Manoj Kumar",
+      "jobRole": "ML Engineer",
+      "address": "Chennai",
+      "mobile": "9876543114",
+      "salary": 68000
+    },
+    {
+      "name": "Sushmita Paul",
+      "jobRole": "Business Analyst",
+      "address": "Pune",
+      "mobile": "9876543115",
+      "salary": 55000
+    },
+    {
+      "name": "Vijay K",
+      "jobRole": "Android Developer",
+      "address": "Madurai",
+      "mobile": "9876543116",
+      "salary": 49000
+    },
+    {
+      "name": "Nisha Rao",
+      "jobRole": "React Developer",
+      "address": "Bangalore",
+      "mobile": "9876543117",
+      "salary": 52000
+    },
+    {
+      "name": "Arvind Krishna",
+      "jobRole": "Team Lead",
+      "address": "Hyderabad",
+      "mobile": "9876543118",
+      "salary": 67000
+    },
+    {
+      "name": "Geetha M",
+      "jobRole": "Tester",
+      "address": "Chennai",
+      "mobile": "9876543119",
+      "salary": 41000
+    },
+    {
+      "name": "Sunil Patil",
+      "jobRole": "Full Stack Developer",
+      "address": "Mumbai",
+      "mobile": "9876543120",
+      "salary": 58000
+    },
+    {
+      "name": "Pooja Singh",
+      "jobRole": "Finance Manager",
+      "address": "Delhi",
+      "mobile": "9876543121",
+      "salary": 60000
+    },
+    {
+      "name": "Kiran Kumar",
+      "jobRole": "Network Engineer",
+      "address": "Hyderabad",
+      "mobile": "9876543122",
+      "salary": 50000
+    },
+    {
+      "name": "Harini R",
+      "jobRole": "Content Writer",
+      "address": "Chennai",
+      "mobile": "9876543123",
+      "salary": 35000
+    },
+    {
+      "name": "Aakash Jain",
+      "jobRole": "SEO Analyst",
+      "address": "Pune",
+      "mobile": "9876543124",
+      "salary": 42000
+    },
+    {
+      "name": "Sridevi K",
+      "jobRole": "Graphic Designer",
+      "address": "Coimbatore",
+      "mobile": "9876543125",
+      "salary": 39000
+    },
+    {
+      "name": "Ravi Teja",
+      "jobRole": "Data Engineer",
+      "address": "Hyderabad",
+      "mobile": "9876543126",
+      "salary": 65000
+    },
+    {
+      "name": "Monika Gupta",
+      "jobRole": "HR Manager",
+      "address": "Delhi",
+      "mobile": "9876543127",
+      "salary": 58000
+    },
+    {
+      "name": "Prakash M",
+      "jobRole": "Flutter Developer",
+      "address": "Chennai",
+      "mobile": "9876543128",
+      "salary": 50000
+    },
+    {
+      "name": "Swathi G",
+      "jobRole": "Operations Manager",
+      "address": "Bangalore",
+      "mobile": "9876543129",
+      "salary": 62000
+    },
+    {
+      "name": "Sathish Kumar",
+      "jobRole": "Embedded Engineer",
+      "address": "Trichy",
+      "mobile": "9876543130",
+      "salary": 48000
+    },
+    {
+      "name": "Anjali Menon",
+      "jobRole": "Support Engineer",
+      "address": "Kochi",
+      "mobile": "9876543131",
+      "salary": 40000
+    },
+    {
+      "name": "Deepak Raj",
+      "jobRole": "AI Engineer",
+      "address": "Chennai",
+      "mobile": "9876543132",
+      "salary": 70000
+    },
+    {
+      "name": "Rekha Sharma",
+      "jobRole": "Accountant",
+      "address": "Pune",
+      "mobile": "9876543133",
+      "salary": 43000
+    },
+    {
+      "name": "Yogesh T",
+      "jobRole": "Java Developer",
+      "address": "Mumbai",
+      "mobile": "9876543134",
+      "salary": 55000
+    },
+    {
+      "name": "Lavanya S",
+      "jobRole": "Marketing Executive",
+      "address": "Bangalore",
+      "mobile": "9876543135",
+      "salary": 38000
+    },
+    {
+      "name": "Imran Khan",
+      "jobRole": "Security Engineer",
+      "address": "Hyderabad",
+      "mobile": "9876543136",
+      "salary": 60000
+    },
+    {
+      "name": "Kavya R",
+      "jobRole": "Data Scientist",
+      "address": "Chennai",
+      "mobile": "9876543137",
+      "salary": 72000
+    },
+    {
+      "name": "Arunoday S",
+      "jobRole": "Backend Developer",
+      "address": "Pune",
+      "mobile": "9876543138",
+      "salary": 56000
+    },
+    {
+      "name": "Ritika Jain",
+      "jobRole": "Talent Acquisition",
+      "address": "Delhi",
+      "mobile": "9876543139",
+      "salary": 42000
+    },
+    {
+      "name": "Gokul P",
+      "jobRole": "React Native Developer",
+      "address": "Coimbatore",
+      "mobile": "9876543140",
+      "salary": 53000
+    },
+    {
+      "name": "Swarna L",
+      "jobRole": "System Analyst",
+      "address": "Hyderabad",
+      "mobile": "9876543141",
+      "salary": 51000
+    },
+    {
+      "name": "Kishore V",
+      "jobRole": "Software Tester",
+      "address": "Chennai",
+      "mobile": "9876543142",
+      "salary": 40000
+    },
+    {
+      "name": "Neha S",
+      "jobRole": "Python Developer",
+      "address": "Mumbai",
+      "mobile": "9876543143",
+      "salary": 58000
+    },
+    {
+      "name": "Mahesh K",
+      "jobRole": "Cloud Engineer",
+      "address": "Bangalore",
+      "mobile": "9876543144",
+      "salary": 65000
+    },
+    {
+      "name": "Aishwarya R",
+      "jobRole": "Admin Executive",
+      "address": "Chennai",
+      "mobile": "9876543145",
+      "salary": 35000
+    },
+    {
+      "name": "Ramesh P",
+      "jobRole": "Support Specialist",
+      "address": "Hyderabad",
+      "mobile": "9876543146",
+      "salary": 37000
+    },
+    {
+      "name": "Tara Devi",
+      "jobRole": "Full Stack Developer",
+      "address": "Delhi",
+      "mobile": "9876543147",
+      "salary": 60000
+    },
+    {
+      "name": "Jeeva M",
+      "jobRole": "Sales Executive",
+      "address": "Trichy",
+      "mobile": "9876543148",
+      "salary": 32000
+    },
+    {
+      "name": "Harsha V",
+      "jobRole": "Blockchain Developer",
+      "address": "Bangalore",
+      "mobile": "9876543149",
+      "salary": 75000
+    }
+  ]
+}
